@@ -1,0 +1,70 @@
+{
+  "best_model": "Random Forest",
+  "dataset_rows": 7043,
+  "churn_rate_percent": 26.54,
+  "results": {
+    "Logistic Regression": {
+      "Accuracy": 0.7963,
+      "Precision": 0.6381,
+      "Recall": 0.5374,
+      "F1-Score": 0.5835,
+      "ROC-AUC": 0.8372,
+      "Confusion_Matrix": [
+        [
+          921,
+          114
+        ],
+        [
+          173,
+          201
+        ]
+      ]
+    },
+    "Random Forest": {
+      "Accuracy": 0.7956,
+      "Precision": 0.6396,
+      "Recall": 0.5267,
+      "F1-Score": 0.5777,
+      "ROC-AUC": 0.8402,
+      "Confusion_Matrix": [
+        [
+          924,
+          111
+        ],
+        [
+          177,
+          197
+        ]
+      ]
+    },
+    "XGBoost": {
+      "Accuracy": 0.802,
+      "Precision": 0.6537,
+      "Recall": 0.5401,
+      "F1-Score": 0.5915,
+      "ROC-AUC": 0.839,
+      "Confusion_Matrix": [
+        [
+          928,
+          107
+        ],
+        [
+          172,
+          202
+        ]
+      ]
+    }
+  },
+  "top_features": {
+    "tenure": 0.1806,
+    "Contract_Month-to-month": 0.171,
+    "TotalCharges": 0.1579,
+    "MonthlyCharges": 0.1298,
+    "TechSupport_No": 0.0837,
+    "InternetService_'Fiber optic'": 0.0826,
+    "PaymentMethod_'Electronic check'": 0.0556,
+    "Contract_'Two year'": 0.0403,
+    "Contract_'One year'": 0.0216,
+    "InternetService_DSL": 0.0206
+  }
+}
