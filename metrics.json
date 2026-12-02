@@ -1,5 +1,5 @@
 {
-  "best_model": "Random Forest",
+  "best_model": "XGBoost",
   "dataset_rows": 7043,
   "churn_rate_percent": 26.54,
   "results": {
@@ -21,19 +21,19 @@
       ]
     },
     "Random Forest": {
-      "Accuracy": 0.7956,
-      "Precision": 0.6396,
-      "Recall": 0.5267,
-      "F1-Score": 0.5777,
-      "ROC-AUC": 0.8402,
+      "Accuracy": 0.7942,
+      "Precision": 0.6364,
+      "Recall": 0.5241,
+      "F1-Score": 0.5748,
+      "ROC-AUC": 0.8388,
       "Confusion_Matrix": [
         [
-          924,
-          111
+          923,
+          112
         ],
         [
-          177,
-          197
+          178,
+          196
         ]
       ]
     },
@@ -56,15 +56,15 @@
     }
   },
   "top_features": {
-    "tenure": 0.1806,
-    "Contract_Month-to-month": 0.171,
-    "TotalCharges": 0.1579,
-    "MonthlyCharges": 0.1298,
-    "TechSupport_No": 0.0837,
-    "InternetService_'Fiber optic'": 0.0826,
-    "PaymentMethod_'Electronic check'": 0.0556,
-    "Contract_'Two year'": 0.0403,
-    "Contract_'One year'": 0.0216,
-    "InternetService_DSL": 0.0206
+    "tenure": 0.1868,
+    "Contract_Month-to-month": 0.1611,
+    "TotalCharges": 0.1594,
+    "MonthlyCharges": 0.1312,
+    "TechSupport_No": 0.0926,
+    "InternetService_Fiber optic": 0.0751,
+    "PaymentMethod_Electronic check": 0.0517,
+    "Contract_Two year": 0.0415,
+    "InternetService_DSL": 0.0229,
+    "Contract_One year": 0.0184
   }
 }

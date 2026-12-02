@@ -26,7 +26,7 @@ def load_data():
         df[col] = df[col].fillna(df[col].median())
 
     for col in CATEGORICAL_FEATURES:
-        df[col] = df[col].astype(str).str.strip()
+        df[col] = df[col].astype(str).str.strip().str.strip("'\"")
 
     y = df["Churn"].astype(str).str.strip().str.lower().isin(["yes", "1", "true"]).astype(int)
     X = df[ALL_FEATURES]
